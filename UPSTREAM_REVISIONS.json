@@ -1,0 +1,15 @@
+{
+  "dataset": {
+    "id": "allenai/tmax-15k-open-instruct",
+    "revision": "7b090eca98bf351356bc1c64290c5c4a09f2f98c"
+  },
+  "megatron_lm": "1dcf0dafa884ad52ffb243625717a3471643e087",
+  "model": {
+    "id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "sglang": "0b3bb0cbe31873994c9f989fddfe2f87ca839fdd",
+  "slime": "681b3adca54105d5ecd3fb822fa0dc58a427e0f9",
+  "tmax": "7387d2f9142397a458dc39f0827a2ab0b4c03cda"
+}
+

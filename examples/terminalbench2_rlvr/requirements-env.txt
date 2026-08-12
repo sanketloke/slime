@@ -1,0 +1,6 @@
+# Extra packages used by the vendored TMAX environment. slime's standard
+# environment already provides Ray, PyTorch, SGLang, Transformers and W&B.
+docker==7.2.0
+openenv-core==0.2.1
+pyarrow==23.0.1
+

@@ -179,6 +179,8 @@ settings.json
 
 wandb/
 outputs/
+/runs/
+/prepared_data/
 local/
 train_rollout_diff_exp/results/
 **/rollout_data/

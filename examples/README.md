@@ -18,4 +18,5 @@ These examples provide concrete examples to leverage slime in your own RL workfl
 - **[search-r1](./search-r1)**: A minimal reproduction of Search-R1, featuring multi-turn conversation and tool-calling.
 - **[strands_sglang](./strands_sglang)**: Integration example with the Strands-Agents scaffolding framework.
 - **[tau-bench](./tau-bench)**: Training in an agentic multi-turn tool use environment (Tau-bench).
+- **[terminalbench2_rlvr](./terminalbench2_rlvr)**: Terminal-agent DPPO using SGLang rollouts and the pinned TMAX sandbox/verifier harness.
 - **[train_infer_mismatch_helper](./train_infer_mismatch_helper)**: Algorithmic methods for rollout correction (e.g., TIS, MIS).
